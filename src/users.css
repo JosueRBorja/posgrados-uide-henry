@@ -1,0 +1,52 @@
+.directory .panel{padding:0;overflow:hidden}
+.directory-filters,.directory-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.directory-filters{padding:22px 22px 12px}
+.directory-filters input,.directory-filters select{border:1px solid var(--line);border-radius:9px;background:white;padding:11px;color:var(--ink);font-size:13px;min-width:0;max-width:100%}
+.directory-filters input{flex:1 1 200px}
+.directory-count{padding:3px 23px 16px;color:var(--muted);font-size:13px}
+.directory-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) 80px 180px;align-items:center;gap:20px;padding:19px 22px;border-top:1px solid var(--line);font-size:14px;overflow-wrap:anywhere}
+.directory-row:hover{background:#fffafc}
+.directory-row small{display:block;color:#655c64;font-size:13px;margin-top:5px;line-height:1.5}
+.directory-row .directory-actions{gap:5px 12px}
+.directory-row button{border:none;background:none;padding:4px 0;color:var(--purple);font-weight:600;font-size:13px}
+.directory-row button:hover{text-decoration:underline}
+.directory-row .enabled,.directory-row .disabled{justify-self:start;border-radius:18px;padding:6px 10px;font-size:12px;font-weight:600}
+.directory-row .enabled{background:#e2f6ef;color:#14654f}
+.directory-row .disabled{background:#eee9ec;color:#614c55}
+.directory-row .pending{justify-self:start;border-radius:18px;padding:6px 10px;background:#fff2d8;color:#78500a;font-size:12px;font-weight:600}
+.user-dialog{margin:auto;color:var(--ink);width:min(520px,94vw);max-height:90dvh;overflow:auto;overflow-wrap:anywhere}
+.user-dialog::backdrop{background:#25081c77;backdrop-filter:blur(3px)}
+.user-dialog .form-field,.user-dialog p,.user-dialog details,.user-dialog fieldset,.user-dialog li{font-size:14px;line-height:1.55;margin:12px 0}
+.user-dialog input,.user-dialog select{min-width:0;max-width:100%}
+.user-dialog .form-field input,.user-dialog .form-field select{font-size:14px;height:auto;padding:10px}
+.user-dialog fieldset{border:1px solid var(--line);border-radius:12px;min-width:0;padding:12px}
+.user-dialog fieldset label{display:flex;align-items:center;gap:9px;padding:6px 0}
+.user-dialog input[type=checkbox]{accent-color:var(--purple);width:17px;height:17px}
+.user-dialog ol{max-height:200px;overflow:auto}
+.user-dialog summary{color:var(--purple);cursor:pointer}
+.user-dialog button:disabled{opacity:.55}
+@media(max-width:1100px){
+.directory-row{grid-template-columns:1fr 1fr;gap:12px}
+.directory-row .directory-actions{grid-column:1/-1}
+}
+@media(max-width:600px){
+.directory-row{grid-template-columns:1fr;padding:16px}
+.directory-filters{padding:15px}
+.directory-filters>*{width:100%}
+.directory .welcome-row{display:grid;gap:14px}
+.user-dialog .modal-actions{flex-wrap:wrap}
+}
+.app-shell:has(.directory) .chat-launcher{display:none}
+.area-list summary{cursor:pointer;color:var(--purple);font-size:13px;margin-top:5px;font-weight:600}
+.area-list section{font-size:13px;margin-top:12px;border-left:3px solid #e8ccd8;padding-left:10px}
+.area-list ul{padding-left:16px;line-height:1.55;margin:5px 0}
+.directory-row:has(details[open]){align-items:start;background:#fcfafb}
+.directory-row .directory-actions{display:flex;flex-wrap:wrap;justify-content:start}
+.directory-row .directory-actions button{text-align:left}
+@media(min-width:1101px){.directory-row{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 70px 275px;gap:14px}}
+.enrollment-choice small{display:block;color:#5b6679;font-size:12px;margin-top:2px}
+.enrollment-choice label{border-bottom:1px solid #ece9ef;padding:10px 0!important}
+.enrollment-choice input{accent-color:var(--purple);flex-shrink:0}
+.roster-actions{display:flex;flex-wrap:wrap;gap:6px;max-width:175px}
+.roster-actions button{width:100%}
+.roster-page .enrollment-add{display:flex;margin:0 0 16px auto}

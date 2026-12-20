@@ -1,0 +1,116 @@
+[
+  {
+    "code": "Aprobada:5a3c1480-df0d-4460-88fb-7f4cf63b0608:2026-12-17T23:27:38.174Z",
+    "body": "Aprobada · Proyecto 1",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:40.161Z"
+  },
+  {
+    "code": "Entrega:5a3c1480-df0d-4460-88fb-7f4cf63b0608:2026-12-17T23:27:38.174Z",
+    "body": "Entrega · Proyecto 1",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:40.039Z"
+  },
+  {
+    "code": "Aprobada:aea0bc5a-4d49-4bb4-8382-071631218f20:2026-12-17T23:27:38.168Z",
+    "body": "Aprobada · Proyecto 3",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:39.913Z"
+  },
+  {
+    "code": "Entrega:aea0bc5a-4d49-4bb4-8382-071631218f20:2026-12-17T23:27:38.168Z",
+    "body": "Entrega · Proyecto 3",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:39.789Z"
+  },
+  {
+    "code": "Aprobada:3e45ceb1-2827-403d-a448-189b0205c9a1:2026-12-17T23:27:38.162Z",
+    "body": "Aprobada · Proyecto 5",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:39.667Z"
+  },
+  {
+    "code": "Entrega:3e45ceb1-2827-403d-a448-189b0205c9a1:2026-12-17T23:27:38.162Z",
+    "body": "Entrega · Proyecto 5",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:39.543Z"
+  },
+  {
+    "code": "Aprobada:7ff320ca-4164-4fcf-bc79-316f5a2dac98:2026-12-17T23:27:38.157Z",
+    "body": "Aprobada · Proyecto 10",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:39.419Z"
+  },
+  {
+    "code": "Entrega:7ff320ca-4164-4fcf-bc79-316f5a2dac98:2026-12-17T23:27:38.157Z",
+    "body": "Entrega · Proyecto 10",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:39.297Z"
+  },
+  {
+    "code": "Aprobada:cecfe9f3-d774-4bd2-ab82-27ecf9da1d3d:2026-12-17T23:27:38.151Z",
+    "body": "Aprobada · Proyecto 15",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:39.173Z"
+  },
+  {
+    "code": "Entrega:cecfe9f3-d774-4bd2-ab82-27ecf9da1d3d:2026-12-17T23:27:38.151Z",
+    "body": "Entrega · Proyecto 15",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:39.054Z"
+  },
+  {
+    "code": "Rechazada:cecfe9f3-d774-4bd2-ab82-27ecf9da1d3d:2026-12-17T23:27:38.143Z",
+    "body": "Rechazada · Proyecto 15",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:38.941Z"
+  },
+  {
+    "code": "Entrega:cecfe9f3-d774-4bd2-ab82-27ecf9da1d3d:2026-12-17T23:27:38.143Z",
+    "body": "Entrega · Proyecto 15",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:38.820Z"
+  },
+  {
+    "code": "plazo:5a3c1480-df0d-4460-88fb-7f4cf63b0608:2026-12-18:1",
+    "body": "Faltan 1 días para Proyecto 1 · 2026-12-18",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:38.703Z"
+  },
+  {
+    "code": "plazo:aea0bc5a-4d49-4bb4-8382-071631218f20:2026-12-20:3",
+    "body": "Faltan 3 días para Proyecto 3 · 2026-12-20",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:38.590Z"
+  },
+  {
+    "code": "plazo:3e45ceb1-2827-403d-a448-189b0205c9a1:2026-12-22:5",
+    "body": "Faltan 5 días para Proyecto 5 · 2026-12-22",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:38.465Z"
+  },
+  {
+    "code": "plazo:7ff320ca-4164-4fcf-bc79-316f5a2dac98:2026-12-27:10",
+    "body": "Faltan 10 días para Proyecto 10 · 2026-12-27",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:38.351Z"
+  },
+  {
+    "code": "plazo:cecfe9f3-d774-4bd2-ab82-27ecf9da1d3d:2027-01-01:15",
+    "body": "Faltan 15 días para Proyecto 15 · 2027-01-01",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:38.230Z"
+  },
+  {
+    "code": "inscripcion:registro@example.test:1",
+    "body": "Inscripción confirmada en Maestría de validación · Ingreso",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:36.773Z"
+  },
+  {
+    "code": "registro:8207A1575CBEF25F04E083913518BE66",
+    "body": "Registro completado en Posgrados UIDE",
+    "email": "registro@example.test",
+    "sent": "2026-12-17T23:27:36.640Z"
+  }
+]

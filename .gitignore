@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vite/
+*.local
+.env
+.env.*
+*.sqlite*
+*.db
+*.pem
+tls.json
+Accesos-iniciales.txt
+qa*.png
+*.log
+*.zip
+.qa-*/

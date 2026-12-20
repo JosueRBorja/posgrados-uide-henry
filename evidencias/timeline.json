@@ -1,0 +1,298 @@
+[
+  {
+    "id": 90,
+    "created": "2026-12-17T38.176Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Cambio de estado",
+    "detail": "Entregada → Calificada · 5a3c1480-df0d-4460-88fb-7f4cf63b0608"
+  },
+  {
+    "id": 89,
+    "created": "2026-12-17T23:27:38.176Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Aprobada",
+    "detail": "Proyecto 1 · 5a3c1480-df0d-4460-88fb-7f4cf63b0608 · Cumple"
+  },
+  {
+    "id": 88,
+    "created": "2026-12-17T38.173Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Cambio de estado",
+    "detail": "Pendiente → Entregada · 5a3c1480-df0d-4460-88fb-7f4cf63b0608"
+  },
+  {
+    "id": 87,
+    "created": "2026-12-17T23:27:38.174Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Entrega",
+    "detail": "Proyecto 1 · 5a3c1480-df0d-4460-88fb-7f4cf63b0608 · "
+  },
+  {
+    "id": 86,
+    "created": "2026-12-17T38.170Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Cambio de estado",
+    "detail": "Entregada → Calificada · aea0bc5a-4d49-4bb4-8382-071631218f20"
+  },
+  {
+    "id": 85,
+    "created": "2026-12-17T23:27:38.171Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Aprobada",
+    "detail": "Proyecto 3 · aea0bc5a-4d49-4bb4-8382-071631218f20 · Cumple"
+  },
+  {
+    "id": 84,
+    "created": "2026-12-17T38.168Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Cambio de estado",
+    "detail": "Pendiente → Entregada · aea0bc5a-4d49-4bb4-8382-071631218f20"
+  },
+  {
+    "id": 83,
+    "created": "2026-12-17T23:27:38.168Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Entrega",
+    "detail": "Proyecto 3 · aea0bc5a-4d49-4bb4-8382-071631218f20 · "
+  },
+  {
+    "id": 82,
+    "created": "2026-12-17T38.165Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Cambio de estado",
+    "detail": "Entregada → Calificada · 3e45ceb1-2827-403d-a448-189b0205c9a1"
+  },
+  {
+    "id": 81,
+    "created": "2026-12-17T23:27:38.164Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Aprobada",
+    "detail": "Proyecto 5 · 3e45ceb1-2827-403d-a448-189b0205c9a1 · Cumple"
+  },
+  {
+    "id": 80,
+    "created": "2026-12-17T38.162Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Cambio de estado",
+    "detail": "Pendiente → Entregada · 3e45ceb1-2827-403d-a448-189b0205c9a1"
+  },
+  {
+    "id": 79,
+    "created": "2026-12-17T23:27:38.162Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Entrega",
+    "detail": "Proyecto 5 · 3e45ceb1-2827-403d-a448-189b0205c9a1 · "
+  },
+  {
+    "id": 78,
+    "created": "2026-12-17T38.159Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Cambio de estado",
+    "detail": "Entregada → Calificada · 7ff320ca-4164-4fcf-bc79-316f5a2dac98"
+  },
+  {
+    "id": 77,
+    "created": "2026-12-17T23:27:38.159Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Aprobada",
+    "detail": "Proyecto 10 · 7ff320ca-4164-4fcf-bc79-316f5a2dac98 · Cumple"
+  },
+  {
+    "id": 76,
+    "created": "2026-12-17T38.157Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Cambio de estado",
+    "detail": "Pendiente → Entregada · 7ff320ca-4164-4fcf-bc79-316f5a2dac98"
+  },
+  {
+    "id": 75,
+    "created": "2026-12-17T23:27:38.157Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Entrega",
+    "detail": "Proyecto 10 · 7ff320ca-4164-4fcf-bc79-316f5a2dac98 · "
+  },
+  {
+    "id": 74,
+    "created": "2026-12-17T38.154Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Cambio de estado",
+    "detail": "Entregada → Calificada · cecfe9f3-d774-4bd2-ab82-27ecf9da1d3d"
+  },
+  {
+    "id": 73,
+    "created": "2026-12-17T23:27:38.154Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Aprobada",
+    "detail": "Proyecto 15 · cecfe9f3-d774-4bd2-ab82-27ecf9da1d3d · Cumple"
+  },
+  {
+    "id": 72,
+    "created": "2026-12-17T38.152Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Cambio de estado",
+    "detail": "Calificada → Entregada · cecfe9f3-d774-4bd2-ab82-27ecf9da1d3d"
+  },
+  {
+    "id": 71,
+    "created": "2026-12-17T23:27:38.151Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Entrega",
+    "detail": "Proyecto 15 · cecfe9f3-d774-4bd2-ab82-27ecf9da1d3d · "
+  },
+  {
+    "id": 70,
+    "created": "2026-12-17T38.145Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Cambio de estado",
+    "detail": "Entregada → Calificada · cecfe9f3-d774-4bd2-ab82-27ecf9da1d3d"
+  },
+  {
+    "id": 69,
+    "created": "2026-12-17T23:27:38.145Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Rechazada",
+    "detail": "Proyecto 15 · cecfe9f3-d774-4bd2-ab82-27ecf9da1d3d · Corrige"
+  },
+  {
+    "id": 68,
+    "created": "2026-12-17T38.143Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Cambio de estado",
+    "detail": "Pendiente → Entregada · cecfe9f3-d774-4bd2-ab82-27ecf9da1d3d"
+  },
+  {
+    "id": 67,
+    "created": "2026-12-17T23:27:38.143Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Entrega",
+    "detail": "Proyecto 15 · cecfe9f3-d774-4bd2-ab82-27ecf9da1d3d · "
+  },
+  {
+    "id": 66,
+    "created": "2026-12-17T38.134Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Actividad asignada",
+    "detail": "Proyecto 1 · 5a3c1480-df0d-4460-88fb-7f4cf63b0608"
+  },
+  {
+    "id": 65,
+    "created": "2026-12-17T38.131Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Actividad asignada",
+    "detail": "Proyecto 3 · aea0bc5a-4d49-4bb4-8382-071631218f20"
+  },
+  {
+    "id": 64,
+    "created": "2026-12-17T38.127Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Actividad asignada",
+    "detail": "Proyecto 5 · 3e45ceb1-2827-403d-a448-189b0205c9a1"
+  },
+  {
+    "id": 63,
+    "created": "2026-12-17T38.124Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Actividad asignada",
+    "detail": "Proyecto 10 · 7ff320ca-4164-4fcf-bc79-316f5a2dac98"
+  },
+  {
+    "id": 62,
+    "created": "2026-12-17T38.120Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Actividad asignada",
+    "detail": "Proyecto 15 · cecfe9f3-d774-4bd2-ab82-27ecf9da1d3d"
+  },
+  {
+    "id": 61,
+    "created": "2026-12-17T23:27:38.116Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Respuesta al seguimiento #1",
+    "detail": "Entendido"
+  },
+  {
+    "id": 60,
+    "created": "2026-12-17T23:27:38.108Z",
+    "actor": "tutor@uide-demo.ec",
+    "person": "Estudiante de Validación",
+    "action": "Seguimiento #1",
+    "detail": "WhatsApp · Sin respuesta · Sin respuesta · Prueba · Revisar"
+  },
+  {
+    "id": 59,
+    "created": "2026-12-17T23:27:38.097Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Perfil actualizado",
+    "detail": ""
+  },
+  {
+    "id": 58,
+    "created": "2026-12-17T23:27:38.035Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Inicio de sesión",
+    "detail": "Postulante"
+  },
+  {
+    "id": 57,
+    "created": "2026-12-17T23:27:36.779Z",
+    "actor": "Sistema",
+    "person": "Estudiante de Validación",
+    "action": "Correo enviado",
+    "detail": "Inscripción confirmada en Maestría de validación · Ingreso"
+  },
+  {
+    "id": 56,
+    "created": "2026-12-17T23:27:36.645Z",
+    "actor": "Sistema",
+    "person": "Estudiante de Validación",
+    "action": "Correo enviado",
+    "detail": "Registro completado en Posgrados UIDE"
+  },
+  {
+    "id": 55,
+    "created": "2026-12-17T23:27:36.524Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Inscripción",
+    "detail": "Maestría de validación · Ingreso"
+  },
+  {
+    "id": 54,
+    "created": "2026-12-17T36.524Z",
+    "actor": "registro@example.test",
+    "person": "Estudiante de Validación",
+    "action": "Registro",
+    "detail": "Maestría de validación"
+  }
+]
