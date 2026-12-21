@@ -16,6 +16,8 @@ React 19 &nbsp; · &nbsp; Node.js 24 &nbsp; · &nbsp; Express 5 &nbsp; · &nbsp;
 
 ## Conoce a Henry
 
+> **Recorrido sugerido.** Desde el tablero del docente consulta tu grupo con Henry. Luego abre un expediente y compara una sugerencia de redacción con el mensaje original antes de aceptarla.
+
 Un docente pregunta *«¿Cuántos estudiantes existen?»* y Henry responde con el número de estudiantes a su cargo. Desde la misma conversación puede abrir el listado y revisar entregas. Cuando un estudiante pregunta por sus pendientes, Henry consulta su propio expediente.
 
 <table>
